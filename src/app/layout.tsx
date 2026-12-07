@@ -6,7 +6,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: { default: "StudyPilot — your AI study copilot", template: "%s · StudyPilot" },
+  title: { default: "StudyPilot — your AI study partner", template: "%s · StudyPilot" },
   description:
     "Upload your notes and let AI turn them into summaries, flashcards, quizzes and a revision plan.",
 };

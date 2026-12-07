@@ -139,7 +139,7 @@ export default function LandingPage() {
           />
           <div className="mx-auto max-w-6xl">
             <p className="mx-auto mb-5 flex w-fit items-center gap-2 rounded-full border border-primary/20 bg-primary/10 px-3.5 py-1.5 text-sm font-medium text-primary">
-              <Sparkles className="size-4" /> Your AI study copilot
+              <Sparkles className="size-4" /> Your AI study partner
             </p>
             <h1 className="mx-auto max-w-4xl text-4xl font-semibold tracking-tight text-balance sm:text-5xl md:text-6xl">
               Turn your notes into everything you need to{" "}
