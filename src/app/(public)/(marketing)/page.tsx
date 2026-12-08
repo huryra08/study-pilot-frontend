@@ -23,38 +23,38 @@ import { cn } from "@/lib/utils";
 const features = [
   {
     icon: FileText,
-    title: "Upload any notes",
-    text: "PDF, Word, text or markdown. We extract the text and keep it organised by subject.",
+    title: "Upload your notes",
+    text: "PDF, Word, plain text or markdown. We pull out the text and keep it under the right subject.",
     tint: "from-sky-500/20 to-cyan-500/10 text-sky-500",
   },
   {
     icon: BrainCircuit,
-    title: "AI summaries",
-    text: "Get a concise summary and the key points of any note in seconds.",
+    title: "Short summaries",
+    text: "Long chapter? Get the main points in a few lines before you decide what to study first.",
     tint: "from-violet-500/20 to-indigo-500/10 text-violet-500",
   },
   {
     icon: Layers,
-    title: "Smart flashcards",
-    text: "Auto-generated cards with spaced repetition so you review at the right time.",
+    title: "Flashcards that come back",
+    text: "Cards you get wrong show up again sooner. Cards you know wait longer.",
     tint: "from-fuchsia-500/20 to-pink-500/10 text-fuchsia-500",
   },
   {
     icon: Target,
-    title: "Quizzes that score themselves",
-    text: "Generate multiple-choice quizzes, take them, and see explanations for every answer.",
+    title: "Quizzes with explanations",
+    text: "Take a quiz made from your own notes and see why each answer is right or wrong.",
     tint: "from-amber-500/20 to-orange-500/10 text-amber-500",
   },
   {
     icon: MessageSquare,
-    title: "Chat with your notes",
-    text: "Ask questions and get answers grounded in your own material, with sources.",
+    title: "Ask your notes",
+    text: "Type a question and get an answer taken from your pages, with the source shown next to it.",
     tint: "from-emerald-500/20 to-teal-500/10 text-emerald-500",
   },
   {
     icon: CalendarCheck,
-    title: "Revision planner",
-    text: "Tell us your exam date and daily hours. Get a realistic day-by-day plan.",
+    title: "A plan for the days left",
+    text: "Enter your exam date and how many hours you have each day. Get a list of what to study and when.",
     tint: "from-rose-500/20 to-red-500/10 text-rose-500",
   },
 ];
@@ -63,20 +63,20 @@ const steps = [
   {
     icon: Upload,
     number: "01",
-    title: "Add your notes",
-    text: "Drop in a PDF or document and keep everything together by subject.",
+    title: "Upload a PDF",
+    text: "Add a lecture note or chapter and file it under a subject.",
   },
   {
     icon: Sparkles,
     number: "02",
-    title: "Get your study kit",
-    text: "StudyPilot turns your material into summaries, flashcards and quizzes.",
+    title: "Get a quiz in seconds",
+    text: "Choose a summary, flashcards or a quiz. It uses only what is in your note.",
   },
   {
     icon: BookOpenCheck,
     number: "03",
-    title: "Learn a little every day",
-    text: "Practice with spaced repetition and see what you’ve mastered.",
+    title: "Review what you missed",
+    text: "Go back to the weak spots a little every day until they stick.",
   },
 ];
 
@@ -139,17 +139,18 @@ export default function LandingPage() {
           />
           <div className="mx-auto max-w-6xl">
             <p className="mx-auto mb-5 flex w-fit items-center gap-2 rounded-full border border-primary/20 bg-primary/10 px-3.5 py-1.5 text-sm font-medium text-primary">
-              <Sparkles className="size-4" /> Your AI study partner
+              <Sparkles className="size-4" /> Built by a student, for exam week
             </p>
             <h1 className="mx-auto max-w-4xl text-4xl font-semibold tracking-tight text-balance sm:text-5xl md:text-6xl">
-              Turn your notes into everything you need to{" "}
+              Stop rereading.{" "}
               <span className="bg-gradient-to-r from-primary to-teal-500 bg-clip-text text-transparent">
-                ace the exam
+                Start remembering.
               </span>
             </h1>
             <p className="mx-auto mt-6 max-w-2xl text-base text-balance text-muted-foreground sm:text-lg">
-              Upload your notes once. StudyPilot creates summaries, flashcards
-              and quizzes, answers your questions, and plans your revision.
+              Drop in your lecture notes or PDFs. StudyPilot turns them into
+              quizzes and flashcards, answers your questions from your own pages,
+              and plans the days before your exam.
             </p>
             <div className="mt-8 flex w-full flex-col items-center justify-center gap-3 sm:flex-row">
               <Link
@@ -159,7 +160,7 @@ export default function LandingPage() {
                   "h-11 w-full px-6 text-base sm:w-auto",
                 )}
               >
-                Start studying free <ArrowRight className="ml-1 size-4" />
+                Try it with your notes <ArrowRight className="ml-1 size-4" />
               </Link>
               <Link
                 href="/login"
@@ -168,9 +169,12 @@ export default function LandingPage() {
                   "h-11 w-full px-6 text-base sm:w-auto",
                 )}
               >
-                I already have an account
+                I have an account
               </Link>
             </div>
+            <p className="mt-5 text-sm text-muted-foreground">
+              Made by Abu Huryra. Free while I am still building it.
+            </p>
           </div>
         </section>
 
@@ -184,7 +188,7 @@ export default function LandingPage() {
                 How it works
               </p>
               <h2 className="text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
-                From notes to know-how in three steps
+                Three steps, nothing fancy
               </h2>
             </div>
             <div className="grid gap-4 md:grid-cols-3 md:gap-5">
@@ -217,19 +221,34 @@ export default function LandingPage() {
           </div>
         </section>
 
-        <section id="features" className="py-16 sm:py-20">
+        <section id="why" className="mx-auto max-w-3xl px-4 py-16 sm:py-20">
+          <p className="mb-3 text-sm font-semibold uppercase tracking-[0.16em] text-primary">
+            Why I built this
+          </p>
+          <h2 className="text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
+            My notes were a mess before every exam
+          </h2>
+          <p className="mt-5 leading-relaxed text-muted-foreground">
+            I kept PDFs, slides and handwritten pages in a dozen places, and
+            revision usually meant rereading everything the night before. I
+            wanted one place where I could drop my notes, get tested on them,
+            and see what I still did not know. So I built StudyPilot, mostly for
+            myself, and now you can use it too.
+          </p>
+          <p className="mt-4 text-sm text-muted-foreground">
+            Abu Huryra, developer of StudyPilot
+          </p>
+        </section>
+
+        <section id="features" className="border-y border-border/70 bg-muted/30 py-16 sm:py-20">
           <div className="mx-auto max-w-6xl px-4">
             <div className="mx-auto mb-10 max-w-2xl text-center sm:mb-12">
               <p className="mb-3 text-sm font-semibold uppercase tracking-[0.16em] text-primary">
-                Made for your next study session
+                What you can do
               </p>
               <h2 className="text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
-                Everything in one calm place
+                Six things StudyPilot does with your notes
               </h2>
-              <p className="mt-4 text-muted-foreground">
-                Spend less time organising and more time understanding what
-                matters.
-              </p>
             </div>
             <div className="grid grid-cols-1 gap-4 sm:gap-5 md:grid-cols-2 lg:grid-cols-3">
               {features.map(({ icon: Icon, title, text, tint }) => (
@@ -259,17 +278,18 @@ export default function LandingPage() {
           </div>
         </section>
 
-        <section className="border-y border-border/70 bg-muted/30 py-16 sm:py-20">
+        <section className="py-16 sm:py-20">
           <div className="mx-auto max-w-6xl px-4">
             <div className="mb-8 text-center">
               <p className="mb-3 text-sm font-semibold uppercase tracking-[0.16em] text-primary">
-                A little preview
+                A quick look
               </p>
               <h2 className="text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
-                See your study kit take shape
+                What you get from one set of notes
               </h2>
               <p className="mt-3 text-muted-foreground">
-                Switch between examples generated from the same biology notes.
+                These examples come from a single biology note. Switch between
+                the summary, the flashcards and the quiz.
               </p>
             </div>
             <DemoPreview />
@@ -285,10 +305,10 @@ export default function LandingPage() {
               <TrendingUp className="size-5" />
             </span>
             <div>
-              <h3 className="font-semibold">See your progress</h3>
+              <h3 className="font-semibold">See what you have covered</h3>
               <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
-                Track quiz scores, study streaks and the cards you have
-                mastered.
+                Your quiz scores and the cards you have mastered are kept in one
+                place, so you know where to spend the next hour.
               </p>
             </div>
           </div>
@@ -297,10 +317,10 @@ export default function LandingPage() {
               <ShieldCheck className="size-5" />
             </span>
             <div>
-              <h3 className="font-semibold">Private by design</h3>
+              <h3 className="font-semibold">Your notes stay yours</h3>
               <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
-                Your notes are only visible to you, and AI answers come from
-                your own material.
+                Only you can see what you upload, and the answers come from your
+                own pages, not from the internet.
               </p>
             </div>
           </div>
@@ -313,15 +333,12 @@ export default function LandingPage() {
               className="pointer-events-none absolute -right-16 -top-24 size-72 rounded-full bg-primary/10 blur-3xl"
             />
             <div className="relative">
-              <p className="mb-3 text-sm font-semibold uppercase tracking-[0.16em] text-primary">
-                Your next study session starts here
-              </p>
               <h2 className="text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
-                Ready to study smarter?
+                Got an exam coming up?
               </h2>
               <p className="mx-auto mt-4 max-w-xl text-muted-foreground">
-                Bring your notes. We&apos;ll help you turn them into a plan you
-                can actually follow.
+                Upload one note and see what it turns into. It takes about a
+                minute.
               </p>
               <Link
                 href="/register"
@@ -330,7 +347,7 @@ export default function LandingPage() {
                   "mt-7 h-11 px-6 text-base",
                 )}
               >
-                Start studying free <ArrowRight className="ml-1 size-4" />
+                Create a free account <ArrowRight className="ml-1 size-4" />
               </Link>
             </div>
           </div>
@@ -347,8 +364,8 @@ export default function LandingPage() {
               <Logo size={30} /> StudyPilot
             </Link>
             <p className="mt-3 max-w-xs text-sm leading-relaxed text-muted-foreground">
-              A calmer way to turn your notes into a study plan that works for
-              you.
+              A study tool made by one student developer, to make exam
+              revision less stressful.
             </p>
           </div>
           <div>
@@ -358,7 +375,7 @@ export default function LandingPage() {
                 href="#features"
                 className="transition-colors hover:text-foreground"
               >
-                Features
+                What you can do
               </Link>
               <Link
                 href="#how-it-works"
@@ -367,10 +384,10 @@ export default function LandingPage() {
                 How it works
               </Link>
               <Link
-                href="#trust"
+                href="#why"
                 className="transition-colors hover:text-foreground"
               >
-                Privacy by design
+                Why I built this
               </Link>
             </div>
           </div>
@@ -390,7 +407,7 @@ export default function LandingPage() {
                 Create an account
               </Link>
               <Link
-                href="https://github.com"
+                href="https://github.com/huryra08"
                 target="_blank"
                 rel="noreferrer"
                 className="transition-colors hover:text-foreground"
@@ -421,8 +438,8 @@ export default function LandingPage() {
           <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-4 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
             <p>© {new Date().getFullYear()} StudyPilot</p>
             <p id="study-guidance">
-              AI-generated study materials are a learning aid; check key facts
-              against your course materials.
+              AI-generated study materials are a learning aid. Please check key
+              facts against your course materials.
             </p>
           </div>
         </div>
